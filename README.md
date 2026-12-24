@@ -1,5 +1,7 @@
 # Projects with my Raspberry Pi's
 
+![GitHub License](https://img.shields.io/github/license/kreier/my_raspberry_pi)
+
 This repository is more for documentation and history of smaller ideas that materialized over the last decade.
 
 ## Raspberry Pi 1B rev 1.2
